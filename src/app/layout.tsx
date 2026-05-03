@@ -39,6 +39,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Ethics Engine · 伦理引擎" }],
     title: "Ethics Engine — A system to compute moral decisions",
     description:
       "Trolley problems, AI dilemmas, and policy choices evaluated under six moral frameworks side by side.",
@@ -49,6 +50,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Ethics Engine — Compute moral decisions",
     description:
